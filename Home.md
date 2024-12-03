@@ -1,6 +1,6 @@
 ## Refactoring and Modernization of Solar Imperium
 
-This project is a refactoring and modernization of **Solar Imperium (v272)**, originally last updated by [ybourbeau](https://sourceforge.net/u/ybourbeau/profile/) in 2016. The goal of this refactor is to bring Solar Imperium into the modern age by updating it to **PHP8** and replacing outdated technologies like **Flash** with **AJAX**. This modernization will make the game more accessible and scalable for modern web technologies, improving the user experience and providing long-term support for the game.
+This project is a refactoring and modernization of **Solar Imperium (v272)**, originally last updated by [Yanick Bourbeau](https://sourceforge.net/u/ybourbeau/profile/) in 2016. The goal of this refactor is to bring Solar Imperium into the modern age by updating it to **PHP8** and replacing outdated technologies like **Flash** with **AJAX**. This modernization will make the game more accessible and scalable for modern web technologies, improving the user experience and providing long-term support for the game.
 
 **Solar Imperium** operates under the **GPLv2 license**, meaning it's free to use, modify, and distribute with the proper attribution.
 
