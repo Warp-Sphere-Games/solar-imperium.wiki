@@ -1,5 +1,3 @@
-# How to Contribute
-
 Welcome! We appreciate your interest in contributing to this project. Please follow the steps below to ensure a smooth contribution process.
 
 ## 1. Assign Yourself an Issue
